@@ -1,5 +1,49 @@
 [
   {
+    "id": "sesion_496281f3",
+    "source": "セシオン杉並",
+    "source_key": "sesion",
+    "source_url": "https://www.sesion-suginami.jp/",
+    "title": "みなとシティバレエ団クリスマス公演！！",
+    "url": "https://www.sesion-suginami.jp/event/hall/7972",
+    "summary": "",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-02",
+    "category": "イベント",
+    "image": "https://www.sesion-suginami.jp/cms/wp-content/uploads/2026/10/1795652697000-041be919-95fb-4085-94e2-e57d73903d1e_1.jpg",
+    "event_dates": []
+  },
+  {
+    "id": "mypl_10ff2710",
+    "source": "まいぷれ杉並区",
+    "source_key": "mypl",
+    "source_url": "https://suginami.mypl.net/",
+    "title": "音楽とバレエ　プレパレーション",
+    "url": "https://suginami.mypl.net/event/00000478357/",
+    "summary": "音楽イベント、コンサート、ライブ 音楽とバレエ プレパレーション",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-02",
+    "category": "イベント",
+    "image": "https://img2.mypl.net/image.php?id=361600&p=bti&s=375_250&op=",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_a272cfd6",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】なみすけと一緒に記念撮影♪「きた！きた！高円寺まつり」のフォトパーティに行ってきました！",
+    "url": "https://suginami.goguynet.jp/2026/12/02/kitakita-koenji-namisuke/",
+    "summary": "11月3日(火・祝)、高円寺北区民集会所で開催された「きた！きた！高円寺まつり」。今回のお目当ては、催しのひとつとして開催された、杉並区の人気キャラクター「なみすけ」のフォトパーティに行ってきました。 整理券の配布は当日 [&#8230;]",
+    "published_at": "2026-12-01",
+    "fetched_at": "2026-12-02",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/11/IMG_0541-1024x767.jpeg",
+    "event_dates": [
+      "2026-11-03"
+    ]
+  },
+  {
     "id": "suginami_city_8d248df1",
     "source": "杉並区公式",
     "source_key": "suginami_city",
@@ -1190,7 +1234,7 @@
     "published_at": "2026-11-30",
     "fetched_at": "2026-12-01",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.city.suginami.tokyo.jp/images/29526/orangenamisuke.png",
     "event_dates": []
   },
   {
@@ -1204,7 +1248,7 @@
     "published_at": "2026-11-30",
     "fetched_at": "2026-12-01",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.city.suginami.tokyo.jp/images/29527/orangenamisuke.png",
     "event_dates": []
   },
   {
@@ -1484,7 +1528,7 @@
     "published_at": "2026-11-30",
     "fetched_at": "2026-12-01",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.city.suginami.tokyo.jp/images/29543/pochette.png",
     "event_dates": []
   },
   {
@@ -1512,7 +1556,7 @@
     "published_at": "2026-11-30",
     "fetched_at": "2026-12-01",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.city.suginami.tokyo.jp/images/29066/fuwafuwairuka.jpg",
     "event_dates": []
   },
   {
@@ -1540,7 +1584,7 @@
     "published_at": "2026-11-30",
     "fetched_at": "2026-12-01",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.city.suginami.tokyo.jp/images/29461/desktop.png",
     "event_dates": []
   },
   {
@@ -1554,7 +1598,7 @@
     "published_at": "2026-11-30",
     "fetched_at": "2026-12-01",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.city.suginami.tokyo.jp/images/29584/motituki.jpg",
     "event_dates": []
   },
   {
@@ -1582,7 +1626,7 @@
     "published_at": "2026-11-30",
     "fetched_at": "2026-12-01",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.city.suginami.tokyo.jp/images/29569/ishidakatunori.jpg",
     "event_dates": []
   },
   {
@@ -7047,51 +7091,5 @@
     "category": "イベント",
     "image": "",
     "event_dates": []
-  },
-  {
-    "id": "goguynet_31f46cfc",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】アド街でも紹介！高円寺の老舗居酒屋「和田屋」で海鮮をいただいてきました。",
-    "url": "https://suginami.goguynet.jp/2026/10/18/wadaya-koenji/",
-    "summary": "高円寺駅北口から徒歩約3分、中通り商店街にある「和田屋（わだや）」。昭和57年創業の老舗居酒屋で、2026年8月22日に放送された「出没！アド街ック天国」では、連日満席の人気店として紹介されました。行かれたことがある方も [&#8230;]",
-    "published_at": "2026-10-17",
-    "fetched_at": "2026-10-18",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/09/IMG_8563-1024x767.jpeg",
-    "event_dates": [
-      "2026-08-22"
-    ]
-  },
-  {
-    "id": "sesion_21f7f11b",
-    "source": "セシオン杉並",
-    "source_key": "sesion",
-    "source_url": "https://www.sesion-suginami.jp/",
-    "title": "ウォーキング基礎講座",
-    "url": "https://www.sesion-suginami.jp/event/%eventcat%/7993",
-    "summary": "",
-    "published_at": "2026-10-17",
-    "fetched_at": "2026-10-17",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "goguynet_0aaaa6d7",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】荻窪の「オーディオ・ノバ」では10月31日(土)までの「秋の補聴器相談会」が開催されています！",
-    "url": "https://suginami.goguynet.jp/2026/10/17/audionova-ogikubo/",
-    "summary": "JR荻窪駅北口から徒歩約2分の青梅街道沿いにある補聴器専門店「オーディオ・ノバ荻窪店」で、「秋の補聴器相談会」が10月31日(土)まで開催されています！ 「オーディオ・ノバ」は、聞こえの相談や補聴器の販売・調整などを行う [&#8230;]",
-    "published_at": "2026-10-16",
-    "fetched_at": "2026-10-17",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/09/IMG_9450-1024x767.jpeg",
-    "event_dates": [
-      "2026-10-31"
-    ]
   }
 ]
