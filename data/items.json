@@ -1,5 +1,63 @@
 [
   {
+    "id": "suginami_city_51da7d53",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "介護保険運営協議会",
+    "url": "https://www.city.suginami.tokyo.jp/s038/event/30480.html",
+    "summary": "",
+    "published_at": "2026-12-03",
+    "fetched_at": "2026-12-03",
+    "category": "イベント",
+    "image": "",
+    "event_dates": []
+  },
+  {
+    "id": "mypl_7f525c24",
+    "source": "まいぷれ杉並区",
+    "source_key": "mypl",
+    "source_url": "https://suginami.mypl.net/",
+    "title": "杉並に咲いた教育の花～堀之内学園創設者・岡田日帰上人をめぐって～",
+    "url": "https://suginami.mypl.net/event/00000480155/",
+    "summary": "講演、シンポジウム 杉並に咲いた教育の花～堀之内学園創設者・岡田日帰上人をめぐって～",
+    "published_at": "2026-12-03",
+    "fetched_at": "2026-12-03",
+    "category": "イベント",
+    "image": "https://img2.mypl.net/image.php?id=364782&p=bti&s=240_240&op=ftrim",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_9706392b",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】ルミネ荻窪にラーメン店「どうとんぼり神座(かむくら)」がついにオープンしました！",
+    "url": "https://suginami.goguynet.jp/2026/12/03/doutonbori-kamukura-ogikubo/",
+    "summary": "10月2日の号外NET杉並区で、この秋オープンすることをお伝えした「どうとんぼり神座（かむくら）荻窪店」。 【杉並区】大阪発の人気ラーメン店「どうとんぼり神座」がルミネ荻窪にこの秋オープンします！ ラーメン好きな方に朗報 [&#8230;]",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-03",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/11/IMG_1247.jpeg",
+    "event_dates": [
+      "2026-10-02"
+    ]
+  },
+  {
+    "id": "suginami_city_e68a30f7",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "昔の生活技術の実演（郷土博物館）",
+    "url": "https://www.city.suginami.tokyo.jp/s113/event/28061.html",
+    "summary": "",
+    "published_at": "2026-12-02",
+    "fetched_at": "2026-12-03",
+    "category": "イベント",
+    "image": "https://www.city.suginami.tokyo.jp/images/28061/jituenshashin.jpg",
+    "event_dates": []
+  },
+  {
     "id": "sesion_496281f3",
     "source": "セシオン杉並",
     "source_key": "sesion",
@@ -7030,66 +7088,5 @@
     "event_dates": [
       "2026-10-24"
     ]
-  },
-  {
-    "id": "goguynet_00e07b34",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】阿佐ヶ谷「キャラバンコーヒー」の跡地に動き！麻辣湯のお店が10月26日(月)にオープンするそうです。",
-    "url": "https://suginami.goguynet.jp/2026/10/20/former-site-of-caravan-coffee/",
-    "summary": "読者様から情報提供いただきました！ 2026年8月末をもって閉店した、阿佐ヶ谷の「キャラバンコーヒー」。 【杉並区】残念です・・・阿佐ヶ谷駅北口のスターロードにある「キャラバンコーヒー 阿佐ヶ谷店」が8月31日(月)をも [&#8230;]",
-    "published_at": "2026-10-19",
-    "fetched_at": "2026-10-20",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_0088-1024x767.jpeg",
-    "event_dates": [
-      "2026-08-31",
-      "2026-10-26"
-    ]
-  },
-  {
-    "id": "goguynet_70027ff5",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】西荻窪駅の「デイリーテーブル 紀ノ国屋」が10月19日(月)にリニューアルオープン！隣にはあのコーヒー店も♪",
-    "url": "https://suginami.goguynet.jp/2026/10/19/kinokuniya-sarutahiko/",
-    "summary": "JR西荻窪駅構内の改札前にある「デイリーテーブル 紀ノ国屋 西荻窪駅店」が、2026年10月19日(月)にリニューアルオープンすることがわかりました！ 自家製寿司が販売再開！ 今回のリニューアルに合わせて、店内でつくる紀 [&#8230;]",
-    "published_at": "2026-10-18",
-    "fetched_at": "2026-10-19",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_0202-1024x767.jpeg",
-    "event_dates": [
-      "2026-10-19"
-    ]
-  },
-  {
-    "id": "suginami_city_e2861d6d",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "公契約審議会",
-    "url": "https://www.city.suginami.tokyo.jp/s011/event/29595.html",
-    "summary": "",
-    "published_at": "2026-10-18",
-    "fetched_at": "2026-10-18",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_dc204d8b",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "【NPO法人耐震総合安全機構（JASO）】マンション耐震セミナー2026（すまい・るホール）",
-    "url": "https://www.city.suginami.tokyo.jp/s095/event/29451.html",
-    "summary": "",
-    "published_at": "2026-10-18",
-    "fetched_at": "2026-10-18",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
   }
 ]
