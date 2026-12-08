@@ -1,5 +1,63 @@
 [
   {
+    "id": "suginami_city_522e6ff0",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "高千穂大学〔総合科目（秋）〕",
+    "url": "https://www.city.suginami.tokyo.jp/s113/event/27454.html",
+    "summary": "",
+    "published_at": "2026-12-08",
+    "fetched_at": "2026-12-08",
+    "category": "イベント",
+    "image": "",
+    "event_dates": []
+  },
+  {
+    "id": "suginami_city_fb049f98",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "高千穂大学（経営学特別講義B）",
+    "url": "https://www.city.suginami.tokyo.jp/s113/event/27468.html",
+    "summary": "",
+    "published_at": "2026-12-08",
+    "fetched_at": "2026-12-08",
+    "category": "イベント",
+    "image": "",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_063c4898",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】阿佐ヶ谷のラーメン店「麺屋ぎいちろう」がオープンしていました！気になるメニューをチェック♪",
+    "url": "https://suginami.goguynet.jp/2026/12/08/giichiro-asagaya/",
+    "summary": "先日の号外NET杉並区で、12月上旬オープン予定とお伝えした阿佐ヶ谷の「麺屋ぎいちろう」。 【杉並区】阿佐ヶ谷パールセンター入り口に「麺屋ぎいちろう」が12月オープン予定です！ 阿佐ヶ谷パールセンター商店街の入り口に、新 [&#8230;]",
+    "published_at": "2026-12-07",
+    "fetched_at": "2026-12-08",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1325-1024x767.jpeg",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_ed6565f5",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】高円寺の「焼肉 肉一」で12月7日から7日間限定のお客様感謝セール！対象メニューが半額に♪",
+    "url": "https://suginami.goguynet.jp/2026/12/07/nikuichi-koenji/",
+    "summary": "高円寺北口の庚申通りにある焼肉店「焼肉 肉一（にくいち）高円寺店」で、7日間限定のお客様感謝セールが開催されます！ お店の入り口には、セールのお知らせなど多くのチラシが貼られていました。 開催期間は2026年12月7日（ [&#8230;]",
+    "published_at": "2026-12-06",
+    "fetched_at": "2026-12-08",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1314-1024x767.jpeg",
+    "event_dates": [
+      "2026-12-07"
+    ]
+  },
+  {
     "id": "goguynet_4920a631",
     "source": "号外NET杉並区",
     "source_key": "goguynet",
@@ -7030,67 +7088,6 @@
     "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_0104-1024x767.jpeg",
     "event_dates": [
       "2026-11-01"
-    ]
-  },
-  {
-    "id": "mypl_ce8e3e99",
-    "source": "まいぷれ杉並区",
-    "source_key": "mypl",
-    "source_url": "https://suginami.mypl.net/",
-    "title": "インド古典舞踊×落語 コラボ公演「語る舞ふ」",
-    "url": "https://suginami.mypl.net/event/00000475935/",
-    "summary": "演劇、ダンス インド古典舞踊×落語 コラボ公演「語る舞ふ」",
-    "published_at": "2026-10-23",
-    "fetched_at": "2026-10-23",
-    "category": "イベント",
-    "image": "https://img2.mypl.net/image.php?id=358586&p=bti&s=375_250&op=",
-    "event_dates": []
-  },
-  {
-    "id": "mypl_16b67dab",
-    "source": "まいぷれ杉並区",
-    "source_key": "mypl",
-    "source_url": "https://suginami.mypl.net/",
-    "title": "民踊舞踊大会",
-    "url": "https://suginami.mypl.net/event/00000478579/",
-    "summary": "季節のイベント、行事 民踊舞踊大会",
-    "published_at": "2026-10-23",
-    "fetched_at": "2026-10-23",
-    "category": "イベント",
-    "image": "https://img2.mypl.net/image.php?id=361895&p=bti&s=375_250&op=",
-    "event_dates": []
-  },
-  {
-    "id": "goguynet_f8ac2ca3",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】なみすけがビールに！？ 誕生20周年を記念したボトルビール「SUGINAMI ＆ BEER」が10月24日(土)から先行販売されることがわかりました！",
-    "url": "https://suginami.goguynet.jp/2026/10/23/suginami-beer-namisuke/",
-    "summary": "JR高円寺駅と阿佐ヶ谷駅のちょうど間にある「高円寺アパートメント」に本社と店舗を構える「アンドビール」さんから情報提供をいただきました。 杉並区公式アニメキャラクター「なみすけ」の誕生20周年をお祝いして、なみすけデザイ [&#8230;]",
-    "published_at": "2026-10-22",
-    "fetched_at": "2026-10-23",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_0238-1024x767.jpeg",
-    "event_dates": [
-      "2026-10-24"
-    ]
-  },
-  {
-    "id": "goguynet_78126fd5",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】「オリンピック 高井戸店」が「MEGAドン・キホーテ」に！現地の様子を見てきました。",
-    "url": "https://suginami.goguynet.jp/2026/10/22/mega-donki-takaido/",
-    "summary": "2026年8月の号外NET杉並区で、9月6日に営業終了したことをお伝えした「オリンピック 高井戸店」。記事のコメント欄に「2026年12月1日にMEGAドン・キホーテ高井戸店としてオープン」という情報をいただきました！そ [&#8230;]",
-    "published_at": "2026-10-21",
-    "fetched_at": "2026-10-22",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_9737-1024x767.jpeg",
-    "event_dates": [
-      "2026-09-06",
-      "2026-12-01"
     ]
   }
 ]
