@@ -1,5 +1,49 @@
 [
   {
+    "id": "mypl_e6e28820",
+    "source": "まいぷれ杉並区",
+    "source_key": "mypl",
+    "source_url": "https://suginami.mypl.net/",
+    "title": "Tokyo parle francais",
+    "url": "https://suginami.mypl.net/event/00000481890/",
+    "summary": "スクール、体験 Tokyo parle francais",
+    "published_at": "2026-12-10",
+    "fetched_at": "2026-12-10",
+    "category": "イベント",
+    "image": "https://img2.mypl.net/image.php?id=2148385072&p=shopn&s=100_130&op=ftrim",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_68cfbe9d",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】大宮八幡宮で「第33回 大宮八幡宮杉並花笠祭り」が12月12日(土)に開催されます！花笠踊りパレードやいも煮もありますよ♪",
+    "url": "https://suginami.goguynet.jp/2026/12/10/suginamihanagasa2026/",
+    "summary": "大宮八幡宮で、2026年12月12日（土）に「第33回 大宮八幡宮杉並花笠祭り」が開催されます！ 開催日：2026年12月12日（土） 時間：10:00～15:00 会場：大宮八幡宮 表参道（杉並区大宮2-3-1） アク [&#8230;]",
+    "published_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/11/IMG_1113-955x767.jpeg",
+    "event_dates": [
+      "2026-12-12"
+    ]
+  },
+  {
+    "id": "suginami_city_5db36a69",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "アニメ「ひらやすみ」第一話先行上映イベント開催！（座・高円寺）",
+    "url": "https://www.city.suginami.tokyo.jp/s033/event/30538.html",
+    "summary": "",
+    "published_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
+    "category": "イベント",
+    "image": "https://www.city.suginami.tokyo.jp/images/30538/event.jpg",
+    "event_dates": []
+  },
+  {
     "id": "sesion_2a5b16da",
     "source": "セシオン杉並",
     "source_key": "sesion",
@@ -130,7 +174,7 @@
     "published_at": "2026-12-04",
     "fetched_at": "2026-12-04",
     "category": "イベント",
-    "image": "",
+    "image": "https://www.sesion-suginami.jp/cms/wp-content/uploads/2026/12/当日タイム等スタンプなし裏.jpg",
     "event_dates": []
   },
   {
@@ -7042,50 +7086,6 @@
     "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_0304-1-1024x767.jpeg",
     "event_dates": [
       "2026-11-04"
-    ]
-  },
-  {
-    "id": "suginami_city_3d9b5861",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "保育⼠バンク！就職・転職フェスタ（新宿エルタワー）",
-    "url": "https://www.city.suginami.tokyo.jp/s010/event/29780.html",
-    "summary": "保育士・保育学生に特化した就活イベントのお知らせです。",
-    "published_at": "2026-10-27",
-    "fetched_at": "2026-10-27",
-    "category": "イベント",
-    "image": "https://www.city.suginami.tokyo.jp/images/29780/hoikusi.jpeg",
-    "event_dates": []
-  },
-  {
-    "id": "goguynet_7a1cb7cd",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】ビーンズ阿佐ヶ谷にぱっかーんと開く “ふわとろオムライス”のお店がオープンすることがわかりました！",
-    "url": "https://suginami.goguynet.jp/2026/10/27/yellow-asagaya/",
-    "summary": "読者様より情報提供いただきました！ 阿佐ヶ谷にある「PIZZA FORNO CAFE ビーンズ阿佐ヶ谷店」の跡地に、オムライスのお店「Yellow 阿佐ヶ谷」の求人情報が出ていたとのことです。 掲載されていた住所が同じと [&#8230;]",
-    "published_at": "2026-10-26",
-    "fetched_at": "2026-10-27",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_0100-1024x767.jpeg",
-    "event_dates": []
-  },
-  {
-    "id": "goguynet_365d6268",
-    "source": "号外NET杉並区",
-    "source_key": "goguynet",
-    "source_url": "https://suginami.goguynet.jp/",
-    "title": "【杉並区】高円寺に「わくわく広場」が10月28日(水)にオープン！嬉しいオープニングセールも♪",
-    "url": "https://suginami.goguynet.jp/2026/10/26/wakuwakuhiroba/",
-    "summary": "高円寺北口の庚申通り商店街に「わくわく広場 高円寺店」が2026年10月28日(水)に新しくオープンすることがわかりました！ この場所には「TSUTAYA Conditioning PILATES 高円寺店」がありました [&#8230;]",
-    "published_at": "2026-10-25",
-    "fetched_at": "2026-10-26",
-    "category": "イベント",
-    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/10/IMG_9621-1024x767.jpeg",
-    "event_dates": [
-      "2026-10-28"
     ]
   }
 ]
