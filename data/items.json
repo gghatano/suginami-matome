@@ -1,5 +1,35 @@
 [
   {
+    "id": "goguynet_2d598b7c",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】残念…高円寺の「下町ワイン酒場NORANEKO(ノラネコ)」が12月28日(月)をもって閉店することがわかりました。",
+    "url": "https://suginami.goguynet.jp/2026/12/12/noraneko-koenji/",
+    "summary": "高円寺駅北口の純情商店街にある「下町ワイン酒場 NORANEKO(ノラネコ)」が、2026年12月28日(月)をもって閉店することがわかりました・・・。 View this post on Instagram &#038;nbsp [&#8230;]",
+    "published_at": "2026-12-11",
+    "fetched_at": "2026-12-12",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1051-1024x767.jpeg",
+    "event_dates": [
+      "2026-12-28"
+    ]
+  },
+  {
+    "id": "suginami_city_2322b931",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "自宅で未経験から“働く力”を身につける！実践型・デジタルスキル講座　生成AIコース（オンライン）",
+    "url": "https://www.city.suginami.tokyo.jp/s121/event/30486.html",
+    "summary": "",
+    "published_at": "2026-12-11",
+    "fetched_at": "2026-12-12",
+    "category": "イベント",
+    "image": "",
+    "event_dates": []
+  },
+  {
     "id": "suginami_city_735808d3",
     "source": "杉並区公式",
     "source_key": "suginami_city",
@@ -7058,34 +7088,6 @@
     "fetched_at": "2026-10-29",
     "category": "イベント",
     "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_c6866f04",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "選挙管理委員会",
-    "url": "https://www.city.suginami.tokyo.jp/s118/event/29687.html",
-    "summary": "",
-    "published_at": "2026-10-29",
-    "fetched_at": "2026-10-29",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "mypl_3f2adb34",
-    "source": "まいぷれ杉並区",
-    "source_key": "mypl",
-    "source_url": "https://suginami.mypl.net/",
-    "title": "第35回　アシバ祭",
-    "url": "https://suginami.mypl.net/event/00000475543/",
-    "summary": "季節のイベント、行事 第35回 アシバ祭",
-    "published_at": "2026-10-29",
-    "fetched_at": "2026-10-29",
-    "category": "イベント",
-    "image": "https://img2.mypl.net/image.php?id=358149&p=bti&s=500_730&op=",
     "event_dates": []
   }
 ]
