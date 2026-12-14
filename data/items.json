@@ -1,5 +1,19 @@
 [
   {
+    "id": "goguynet_f918efc9",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】東高円寺駅近くの人気ラーメン店「豚骨 蒼翔（あおと）」で特製ラーメンをいただいてきました！",
+    "url": "https://suginami.goguynet.jp/2026/12/14/aoto/",
+    "summary": "東京メトロ丸ノ内線・東高円寺駅から徒歩2分ほど、青梅街道沿いにある「豚骨 蒼翔（とんこつ あおと）」。 立川の人気ラーメン店「ぱったぱた」の2号店で、食べログTOP5000にも選ばれた人気の豚骨ラーメン店です。 入口の券 [&#8230;]",
+    "published_at": "2026-12-13",
+    "fetched_at": "2026-12-14",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/11/IMG_0290-1024x767.jpeg",
+    "event_dates": []
+  },
+  {
     "id": "mypl_3f047a89",
     "source": "まいぷれ杉並区",
     "source_key": "mypl",
@@ -7071,20 +7085,6 @@
     "source_url": "https://www.city.suginami.tokyo.jp/",
     "title": "建築審査会",
     "url": "https://www.city.suginami.tokyo.jp/s092/event/28772.html",
-    "summary": "",
-    "published_at": "2026-10-29",
-    "fetched_at": "2026-10-29",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_0d1d87c9",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "まちづくり景観審議会景観専門部会",
-    "url": "https://www.city.suginami.tokyo.jp/s094/event/29613.html",
     "summary": "",
     "published_at": "2026-10-29",
     "fetched_at": "2026-10-29",
