@@ -1,5 +1,49 @@
 [
   {
+    "id": "suginami_city_0a99751c",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "令和9年1月の専門家による空き家の総合無料相談（杉並区役所ほか）",
+    "url": "https://www.city.suginami.tokyo.jp/s093/event/29992.html",
+    "summary": "",
+    "published_at": "2026-12-17",
+    "fetched_at": "2026-12-17",
+    "category": "イベント",
+    "image": "",
+    "event_dates": []
+  },
+  {
+    "id": "suginami_city_1cead0da",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "Flute Koto Harp Trio Concert Vol.2（杉並公会堂）",
+    "url": "https://www.city.suginami.tokyo.jp/s030/event/30414.html",
+    "summary": "",
+    "published_at": "2026-12-17",
+    "fetched_at": "2026-12-17",
+    "category": "イベント",
+    "image": "https://www.city.suginami.tokyo.jp/images/30414/img_6393.jpeg",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_cffc12b7",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】もうすぐクリスマス♪阿佐ヶ谷パールセンター商店街の「誠和不動産販売」に12月19日(土)サンタさんがやってくるそうです！",
+    "url": "https://suginami.goguynet.jp/2026/12/17/seiwafudosan-asagaya-santa2026/",
+    "summary": "クリスマスシーズンのお楽しみイベントのお知らせです！ 阿佐ヶ谷パールセンター商店街に本社を構える「誠和不動産販売」さんで、2026年12月19日(土)に「サンタが阿佐ヶ谷にやってくる！2026」が開催されることがわかりま [&#8230;]",
+    "published_at": "2026-12-16",
+    "fetched_at": "2026-12-17",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1544-1024x767.jpeg",
+    "event_dates": [
+      "2026-12-19"
+    ]
+  },
+  {
     "id": "suginami_city_ac7c0643",
     "source": "杉並区公式",
     "source_key": "suginami_city",
@@ -7048,48 +7092,6 @@
     "fetched_at": "2026-10-31",
     "category": "イベント",
     "image": "https://www.city.suginami.tokyo.jp/images/29065/tabunkaqr.png",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_e39be416",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "フルートオーケストラセドルリアン　オータムコンサート（杉並公会堂）",
-    "url": "https://www.city.suginami.tokyo.jp/s030/event/28813.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_be25c3a0",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "【事前予約制】日本フィル公開リハーサル（杉並公会堂）",
-    "url": "https://www.city.suginami.tokyo.jp/s030/event/28830.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "https://www.city.suginami.tokyo.jp/images/28830/koukairihasaru.jpg",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_5f9d44b2",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "杉並公会堂クリスマスツリー点灯式2026",
-    "url": "https://www.city.suginami.tokyo.jp/s030/event/28892.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "",
     "event_dates": []
   }
 ]
