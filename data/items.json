@@ -1,5 +1,49 @@
 [
   {
+    "id": "suginami_city_c5b4d883",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "令和8年度杉並区在宅医療推進フォーラム（セシオン杉並）",
+    "url": "https://www.city.suginami.tokyo.jp/s041/event/29686.html",
+    "summary": "",
+    "published_at": "2026-12-20",
+    "fetched_at": "2026-12-20",
+    "category": "イベント",
+    "image": "",
+    "event_dates": []
+  },
+  {
+    "id": "suginami_city_7fc97ee4",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "児童養護施設退所者等応援基金報告会の開催について（杉並区役所ほか）",
+    "url": "https://www.city.suginami.tokyo.jp/s057/event/30796.html",
+    "summary": "",
+    "published_at": "2026-12-20",
+    "fetched_at": "2026-12-20",
+    "category": "イベント",
+    "image": "",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_0013dc00",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】待望の♪高円寺の「麺屋かむい」が12月1日(火)にリニューアルオープンしていました！",
+    "url": "https://suginami.goguynet.jp/2026/12/20/kamui-koenji/",
+    "summary": "読者様から情報提供いただきました！ 高円寺駅南口から徒歩約3分、パル商店街の角を曲がったところにある「麺屋かむい」がリニューアルオープンしていました！ 公式Xによると、改修工事のため8月から休業されていましたが、2026 [&#8230;]",
+    "published_at": "2026-12-19",
+    "fetched_at": "2026-12-20",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1384-1024x767.jpeg",
+    "event_dates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "id": "goguynet_55c89edb",
     "source": "号外NET杉並区",
     "source_key": "goguynet",
@@ -7047,50 +7091,6 @@
     "source_url": "https://www.city.suginami.tokyo.jp/",
     "title": "税金なんでも相談会（東京税理士会荻窪支部）",
     "url": "https://www.city.suginami.tokyo.jp/s028/event/29034.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_e3d57a92",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "ダリと旅する北塩原村 in 高円寺マシタ",
-    "url": "https://www.city.suginami.tokyo.jp/s030/event/28935.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "https://www.city.suginami.tokyo.jp/images/28935/dsc.jpg",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_eae9bf53",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "【11月16日開催】青梅市物産展（杉並区役所）",
-    "url": "https://www.city.suginami.tokyo.jp/s030/event/29007.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "https://www.city.suginami.tokyo.jp/images/29007/danngo.jpg",
-    "event_dates": [
-      "2026-11-16"
-    ]
-  },
-  {
-    "id": "suginami_city_b3cacc12",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "多文化共生パネルディスカッション　彩りあうまちすぎなみ（セシオン杉並）",
-    "url": "https://www.city.suginami.tokyo.jp/s030/event/29024.html",
     "summary": "",
     "published_at": "2026-10-31",
     "fetched_at": "2026-10-31",
