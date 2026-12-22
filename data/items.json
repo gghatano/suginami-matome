@@ -1,5 +1,23 @@
 [
   {
+    "id": "goguynet_5b110f5c",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】高円寺に家系ラーメン店「横浜家系ラーメン 藤崎家」が12月18日(金)グランドオープン！ライス無料・おかわり自由だそうです。",
+    "url": "https://suginami.goguynet.jp/2026/12/22/fujisakiya-koenji/",
+    "summary": "12月6日の号外NET杉並区の記事で11月26日をもって閉店をお伝えした「芳香麻辣湯（ファンシャンマーラータン）高円寺北口店」。 【杉並区】残念・・・高円寺純情商店街の「芳香麻辣湯(ファンシャンマーラータン)高円寺北口店 [&#8230;]",
+    "published_at": "2026-12-21",
+    "fetched_at": "2026-12-22",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1588-1024x767.jpeg",
+    "event_dates": [
+      "2026-11-26",
+      "2026-12-06",
+      "2026-12-18"
+    ]
+  },
+  {
     "id": "mypl_371da68b",
     "source": "まいぷれ杉並区",
     "source_key": "mypl",
@@ -7077,20 +7095,6 @@
     "source_url": "https://www.city.suginami.tokyo.jp/",
     "title": "ボイストレーニング（コミュニティふらっと方南）",
     "url": "https://www.city.suginami.tokyo.jp/s026/event/28964.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_00870900",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "人類の美を楽しむ（美術講座）（コミュニティふらっと永福）",
-    "url": "https://www.city.suginami.tokyo.jp/s026/event/29063.html",
     "summary": "",
     "published_at": "2026-10-31",
     "fetched_at": "2026-10-31",
