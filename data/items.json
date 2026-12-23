@@ -1,5 +1,35 @@
 [
   {
+    "id": "suginami_city_58446dbe",
+    "source": "杉並区公式",
+    "source_key": "suginami_city",
+    "source_url": "https://www.city.suginami.tokyo.jp/",
+    "title": "善福寺川「水鳥の棲む水辺」創出事業シンポジウム（勤労福祉会館）",
+    "url": "https://www.city.suginami.tokyo.jp/s098/event/29958.html",
+    "summary": "",
+    "published_at": "2026-12-23",
+    "fetched_at": "2026-12-23",
+    "category": "イベント",
+    "image": "https://www.city.suginami.tokyo.jp/images/29958/symposium.png",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_8059ce8a",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】お菓子がいっぱい♪荻窪タウンセブンに「王様のお菓子ランド」が11月20日(金)オープンしました！",
+    "url": "https://suginami.goguynet.jp/2026/12/23/king-okashiland-ogikubo/",
+    "summary": "荻窪タウンセブンの地下1階、上りエスカレーター横、ビアードパパの向かいに「王様のお菓子ランド 荻窪店」が2026年11月20日(金)にオープンしていました！ 以前は同じ場所に「お菓子の成田屋」さんがあり、おせんべいなどが [&#8230;]",
+    "published_at": "2026-12-22",
+    "fetched_at": "2026-12-23",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1506-1024x767.jpeg",
+    "event_dates": [
+      "2026-11-20"
+    ]
+  },
+  {
     "id": "goguynet_5b110f5c",
     "source": "号外NET杉並区",
     "source_key": "goguynet",
@@ -7067,34 +7097,6 @@
     "source_url": "https://www.city.suginami.tokyo.jp/",
     "title": "映画「オレンジ・ランプ」鑑賞会（コミュニティふらっと馬橋）",
     "url": "https://www.city.suginami.tokyo.jp/s024/event/28874.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_4eafb5cf",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "ふらっとすぎはちキャリア形成講座（コミュニティふらっと高円寺南）",
-    "url": "https://www.city.suginami.tokyo.jp/s024/event/28984.html",
-    "summary": "",
-    "published_at": "2026-10-31",
-    "fetched_at": "2026-10-31",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_8518a177",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "ボイストレーニング（コミュニティふらっと方南）",
-    "url": "https://www.city.suginami.tokyo.jp/s026/event/28964.html",
     "summary": "",
     "published_at": "2026-10-31",
     "fetched_at": "2026-10-31",
