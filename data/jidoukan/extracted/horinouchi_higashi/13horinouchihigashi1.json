@@ -153,30 +153,6 @@
         ]
       },
       {
-        "title": "ドッジボール交流会",
-        "subtitle": "令和8年度 第15回 杉並区児童館 第2ブロック",
-        "audience": "kids",
-        "regular": false,
-        "sessions": [
-          {
-            "date": "2027-02-27",
-            "start": "13:55",
-            "end": "16:30"
-          }
-        ],
-        "place": "杉並第十小学校体育館",
-        "target": "低学年チーム（1・2年生）1チーム10人、高学年チーム（3〜6年生）1チーム10人",
-        "capacity": "",
-        "requires_application": true,
-        "application_start": "",
-        "application_end": "",
-        "application_method": "1月のおたよりでお知らせ",
-        "notes": [
-          "6チームでの交流試合（堀ノ内東・和田中央・高円寺南・高円寺東児童館、杉並第三小学校・高円寺学園放課後等居場所事業）",
-          "会場のスペースに限りがあるため保護者の観戦はできない"
-        ]
-      },
-      {
         "title": "高学年タイム",
         "subtitle": "",
         "audience": "kids",

@@ -1,0 +1,1011 @@
+{
+  "pdf_url": "https://www.city.suginami.tokyo.jp/documents/3516/13horinouchihigashi2701.pdf",
+  "pdf_label": "堀ノ内東児童館のおたより1月号（PDF：845KB）",
+  "sha256": "40ad7c98681ea9f28468faa034cd77ab3ffedc87d467ab8f2a6fdd6536aba390",
+  "extracted_at": "2026-12-27T23:23:58+00:00",
+  "method": "claude-scheduled-session",
+  "data": {
+    "year": 2027,
+    "month": 1,
+    "events": [
+      {
+        "title": "第40回 ほりとんもちつき大会",
+        "subtitle": "杉並第十小学校地域子育てネットワーク事業",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-24",
+            "start": "12:30",
+            "end": "15:00"
+          }
+        ],
+        "place": "堀ノ内東児童館",
+        "target": "どなたでも",
+        "capacity": "入場券が必要",
+        "requires_application": true,
+        "application_start": "2027-01-08",
+        "application_end": "",
+        "application_method": "入場券を児童館で配布（日曜・祝日・館内整理日は配布なし）",
+        "notes": [
+          "受付 12:15〜14:30",
+          "当日の持ち物：おもちを入れるうつわ・水筒・おはし・くつぶくろ",
+          "当日の自転車での来場は控える",
+          "主催：ほりとんもちつき大会実行委員会"
+        ]
+      },
+      {
+        "title": "おもち配り隊！",
+        "subtitle": "ほりとんもちつき大会",
+        "audience": "kids",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "16:00",
+            "end": "16:45"
+          }
+        ],
+        "place": "",
+        "target": "小学2年生以上",
+        "capacity": "先着8名",
+        "requires_application": true,
+        "application_start": "2027-01-06",
+        "application_end": "",
+        "application_method": "児童館の受付で",
+        "notes": [
+          "もちつき大会（24日）でおもちを配るスタッフの募集",
+          "13日（水）16:00〜16:45 はスタッフ説明会"
+        ]
+      },
+      {
+        "title": "おりがみの時間",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "15:30",
+            "end": ""
+          },
+          {
+            "date": "2027-01-13",
+            "start": "15:55",
+            "end": ""
+          }
+        ],
+        "place": "",
+        "target": "小学1年生以上",
+        "capacity": "各回先着5名",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "①15:30〜 ②15:55〜",
+          "ボランティアの先生に教えてもらいながらおりがみを作る"
+        ]
+      },
+      {
+        "title": "エルダーおはなしの会",
+        "subtitle": "",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-14",
+            "start": "15:30",
+            "end": "16:00"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子〜小学生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "ボランティアさんが楽しいおはなしをしてくれる",
+          "小学生向けのお話だが乳幼児親子も参加できる"
+        ]
+      },
+      {
+        "title": "ドッジボール交流会",
+        "subtitle": "令和8年度 第15回 杉並区児童館 第2ブロック",
+        "audience": "kids",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-02-27",
+            "start": "13:30",
+            "end": "16:30"
+          }
+        ],
+        "place": "杉並第十小学校体育館",
+        "target": "低学年チーム（1・2年生）1チーム15人、高学年チーム（3〜6年生）1チーム15人",
+        "capacity": "先着",
+        "requires_application": true,
+        "application_start": "2027-01-13",
+        "application_end": "2027-02-03",
+        "application_method": "申込用紙で（詳細は館内掲示・申込用紙を確認）",
+        "notes": [
+          "6チームでの交流試合（堀ノ内東・和田中央・高円寺南・高円寺東児童館、杉並第三小学校・高円寺学園放課後等居場所事業）",
+          "日曜・祝日は申込できない",
+          "練習開始日：2/3（水）",
+          "会場のスペースに限りがあるため保護者の観戦はできない"
+        ]
+      },
+      {
+        "title": "さんぽあてタイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-05",
+            "start": "11:10",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-05",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-06",
+            "start": "11:10",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-06",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "11:10",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-08",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-12",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-25",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "17:05",
+            "end": "17:25"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "17:05",
+            "end": "17:25"
+          }
+        ],
+        "place": "",
+        "target": "",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "3年生以上 17:05〜17:15、1・2年生 17:15〜17:25",
+          "5〜7日は午前さんぽあてタイムも：3年生以上 11:10〜11:20、1・2年生 11:20〜11:30"
+        ]
+      },
+      {
+        "title": "高学年タイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-08",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "17:30",
+            "end": "17:45"
+          }
+        ],
+        "place": "",
+        "target": "4〜6年生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "22日（金）はお休み"
+        ]
+      },
+      {
+        "title": "ドッジボールタイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-05",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-06",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-08",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-12",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-16",
+            "start": "16:25",
+            "end": "16:45"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-25",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "16:10",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-30",
+            "start": "16:25",
+            "end": "16:45"
+          }
+        ],
+        "place": "",
+        "target": "",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "平日：1・2年生 16:10〜16:25、3年生以上 16:25〜16:40",
+          "土曜：全学年 16:25〜16:45",
+          "23日（土）はお休み"
+        ]
+      },
+      {
+        "title": "卓球タイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-05",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-06",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-08",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-12",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-16",
+            "start": "09:00",
+            "end": "11:45"
+          },
+          {
+            "date": "2027-01-16",
+            "start": "13:00",
+            "end": "16:00"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-25",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "17:00",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-30",
+            "start": "09:00",
+            "end": "11:45"
+          },
+          {
+            "date": "2027-01-30",
+            "start": "13:00",
+            "end": "16:00"
+          }
+        ],
+        "place": "",
+        "target": "3年生以上",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "19日（火）・23日（土）はお休み"
+        ]
+      },
+      {
+        "title": "中高生タイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-06",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "17:30",
+            "end": "17:45"
+          }
+        ],
+        "place": "",
+        "target": "中・高校生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": []
+      },
+      {
+        "title": "卓球グループ",
+        "subtitle": "児童館グループ活動",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-19",
+            "start": "17:00",
+            "end": "17:40"
+          }
+        ],
+        "place": "",
+        "target": "",
+        "capacity": "登録制",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "コーチに卓球のやり方を教えてもらう"
+        ]
+      },
+      {
+        "title": "きらきらグループ",
+        "subtitle": "児童館グループ活動",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-12",
+            "start": "16:20",
+            "end": "17:00"
+          }
+        ],
+        "place": "",
+        "target": "",
+        "capacity": "登録制",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "障がいのある子もない子もみんなで一緒に活動する"
+        ]
+      },
+      {
+        "title": "1年生グループ",
+        "subtitle": "児童館グループ活動",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-07",
+            "start": "15:15",
+            "end": "16:00"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "15:15",
+            "end": "16:00"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "15:15",
+            "end": "16:00"
+          }
+        ],
+        "place": "",
+        "target": "1年生",
+        "capacity": "登録制",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "1年生のみんなで活動する時間"
+        ]
+      },
+      {
+        "title": "パパも一緒に〜もちろんママもね〜",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-16",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "パパの子育てを応援するプログラム"
+        ]
+      },
+      {
+        "title": "講演会＆相談会〜どんな社会でも乗り越えていける子を育てるには〜",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-02-25",
+            "start": "11:00",
+            "end": "12:30"
+          }
+        ],
+        "place": "乳幼児室",
+        "target": "乳幼児の保護者",
+        "capacity": "10名（先着順）",
+        "requires_application": true,
+        "application_start": "2027-02-04",
+        "application_end": "",
+        "application_method": "受付で保護者本人が",
+        "notes": [
+          "予告（2月の行事）",
+          "11:00〜11:30 講演会／11:30〜12:00 質問タイム／12:00〜12:30 相談会",
+          "講師：飯田 佳子先生（公認心理師）",
+          "乳幼児期だからこそ取り組める自己肯定感の基礎を育むためのポイントを学ぶ",
+          "託児なし。子どもと一緒でも参加できる"
+        ]
+      },
+      {
+        "title": "子育て支援講座「ほめるってどうするの？」〜ほめて育てる育児のコツ講座〜",
+        "subtitle": "出張",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-02-03",
+            "start": "",
+            "end": ""
+          },
+          {
+            "date": "2027-02-10",
+            "start": "",
+            "end": ""
+          },
+          {
+            "date": "2027-02-17",
+            "start": "",
+            "end": ""
+          }
+        ],
+        "place": "和田中央児童館",
+        "target": "杉並区在住の1歳半〜3歳の子を持つ保護者（3回すべてに参加可能な方）",
+        "capacity": "",
+        "requires_application": true,
+        "application_start": "2027-01-13",
+        "application_end": "",
+        "application_method": "第2ブロック児童館の窓口で直接、またはWeb（LoGoフォーム）",
+        "notes": [
+          "予告（2月の申込制講座）。全3回の講座",
+          "時刻はおたよりに記載なし",
+          "窓口：堀ノ内東・高円寺東・高円寺南・和田中央児童館、子ども・子育てプラザ高円寺",
+          "申込フォーム：https://logoform.jp/f/6NJY3",
+          "保護者のみの参加も歓迎。同室託児スペースあり（希望者は申し出る）"
+        ]
+      },
+      {
+        "title": "ぱんだタイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-12",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児とその保護者",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "すべりだいやトンネルで体を動かして遊ぶ",
+          "おたよりの表では、ぱんだタイムとアスレチックタイムの対象・内容が前月までと入れ替わっている（前月まではぱんだタイムが「ひとり歩きがはじまったら・体操・ふれあい遊び」）。表の記載のまま登録"
+        ]
+      },
+      {
+        "title": "アスレチックタイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "10:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "10:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "ひとり歩きがはじまったら",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "体操・ふれあい遊び",
+          "おたよりの表では、ぱんだタイムとアスレチックタイムの対象・内容が前月までと入れ替わっている（前月まではアスレチックタイムが「乳幼児とその保護者・すべり台やトンネル」）。表の記載のまま登録"
+        ]
+      },
+      {
+        "title": "ひよこタイム",
+        "subtitle": "ゆうキッズスタート事業",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-14",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "ねんねの赤ちゃんから",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "ママトーク・親子遊び",
+          "19〜21日はもちつき大会の準備のためミニプログラムはお休み"
+        ]
+      },
+      {
+        "title": "コンビカータイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-05",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-06",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-07",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-08",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-12",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-13",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-14",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-15",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-16",
+            "start": "09:00",
+            "end": "16:00"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-19",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-20",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-21",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-22",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-25",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-26",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-27",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-28",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-29",
+            "start": "10:00",
+            "end": ""
+          },
+          {
+            "date": "2027-01-30",
+            "start": "09:00",
+            "end": "16:00"
+          }
+        ],
+        "place": "",
+        "target": "",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "平日は10:00〜小学生下校時間の15分前まで",
+          "プログラムの時間を除く。同時に3台まで",
+          "23日（土）はもちつき大会準備のためお休み"
+        ]
+      },
+      {
+        "title": "サンカード利用の日",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-10",
+            "start": "09:00",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-17",
+            "start": "09:00",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-31",
+            "start": "09:00",
+            "end": "17:00"
+          }
+        ],
+        "place": "",
+        "target": "",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "小学生以上も保護者の付き添いが必要",
+          "24日はもちつき大会のためお休み"
+        ]
+      }
+    ],
+    "closed_days": [
+      {
+        "date": "2027-01-01",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-02",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-03",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-04",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-09",
+        "reason": "館内整理日"
+      },
+      {
+        "date": "2027-01-11",
+        "reason": "成人の日"
+      }
+    ]
+  }
+}

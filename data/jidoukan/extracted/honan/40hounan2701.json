@@ -1,0 +1,611 @@
+{
+  "pdf_url": "https://www.city.suginami.tokyo.jp/documents/3517/40hounan2701.pdf",
+  "pdf_label": "方南児童館のおたより1月号（PDF：951KB）",
+  "sha256": "8e564950f32e22d5ea21d62519268ce3aa3bc91af1cf5f5dfb95f95acfd43525",
+  "extracted_at": "2026-12-27T23:23:58+00:00",
+  "method": "claude-scheduled-session",
+  "data": {
+    "year": 2027,
+    "month": 1,
+    "events": [
+      {
+        "title": "伝承遊び市",
+        "subtitle": "方南小学校地域子育てネットワーク事業",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-23",
+            "start": "15:00",
+            "end": "16:15"
+          }
+        ],
+        "place": "方南小学校 体育館",
+        "target": "乳幼児親子から大人までどなたでも",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "昔遊びをとおして、大人も子どもも一緒に楽しみながら多世代交流ができるイベント",
+          "遊べる遊び：おりがみ・あやとり・かるた・はねつき・ふくわらい・こま・けんだま・おてだま",
+          "みてみてステージ 15:00〜15:30（予定）：小学生による技の発表",
+          "主催：伝承遊び市実行委員会。協力：方南小学校・方南小学校学校支援本部・方南小学校PTA・泉南中学校・主任児童委員・コミュニティふらっと方南・方南こぶしの会・方南児童館"
+        ]
+      },
+      {
+        "title": "伝承遊び検定",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-05",
+            "start": "14:00",
+            "end": "14:45"
+          },
+          {
+            "date": "2027-01-06",
+            "start": "14:00",
+            "end": "14:45"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "14:00",
+            "end": "14:45"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "15:15",
+            "end": "15:45"
+          }
+        ],
+        "place": "遊戯室",
+        "target": "1年生〜",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "23日（土）の「伝承遊び市」に向けて、こま・けん玉・あやとり・おてだまのレベルアップを目指す"
+        ]
+      },
+      {
+        "title": "つくってみよう「ふきごま」",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-19",
+            "start": "16:00",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "16:00",
+            "end": "17:00"
+          }
+        ],
+        "place": "図工室",
+        "target": "1年生〜",
+        "capacity": "当日申込・15分交代（各回12人）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "息をふきかけてまわるこまをつくる"
+        ]
+      },
+      {
+        "title": "いろいろ鬼ごっこ",
+        "subtitle": "スペシャルゲームタイム",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-07",
+            "start": "16:00",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "16:00",
+            "end": "16:40"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "16:00",
+            "end": "16:40"
+          }
+        ],
+        "place": "遊戯室",
+        "target": "1年生〜",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "毎回ちがう鬼ごっこで遊ぶ"
+        ]
+      },
+      {
+        "title": "ぽけっとのへや",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-12",
+            "start": "16:00",
+            "end": "16:30"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "16:00",
+            "end": "16:30"
+          }
+        ],
+        "place": "2階 学童クラブ室",
+        "target": "1年生〜",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "ボランティアの先生による絵本や紙芝居の読み聞かせ"
+        ]
+      },
+      {
+        "title": "出前児童館",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-26",
+            "start": "15:00",
+            "end": "16:00"
+          }
+        ],
+        "place": "方南小 たけの子くらぶのへや",
+        "target": "たけの子くらぶ",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "たけの子くらぶで「ふきごま」をつくる"
+        ]
+      },
+      {
+        "title": "いちりんしゃタイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-08",
+            "start": "15:45",
+            "end": "16:30"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "15:45",
+            "end": "16:30"
+          },
+          {
+            "date": "2027-01-16",
+            "start": "11:15",
+            "end": "11:45"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "15:45",
+            "end": "16:30"
+          },
+          {
+            "date": "2027-01-23",
+            "start": "11:15",
+            "end": "11:45"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "15:45",
+            "end": "16:30"
+          },
+          {
+            "date": "2027-01-30",
+            "start": "11:15",
+            "end": "11:45"
+          }
+        ],
+        "place": "遊戯室",
+        "target": "1年生〜",
+        "capacity": "申込不要（金曜は15分交代）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "持ち物：うわばき",
+          "金曜 15:45〜16:30、土曜 11:15〜11:45"
+        ]
+      },
+      {
+        "title": "高学年・中高生タイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-05",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-06",
+            "start": "17:15",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-12",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "17:15",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "17:15",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "17:30",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "17:15",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "17:30",
+            "end": "17:45"
+          }
+        ],
+        "place": "遊戯室",
+        "target": "5年生〜（木曜のみ4年生も可）",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "火・木は17:30〜17:45、水は17:15〜17:45"
+        ]
+      },
+      {
+        "title": "親子リトミック",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-02-10",
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "date": "2027-02-10",
+            "start": "11:10",
+            "end": "11:40"
+          }
+        ],
+        "place": "方南児童館 遊戯室",
+        "target": "1部：抱っこ〜はいはいのお子さん／2部：一人歩きができるお子さん",
+        "capacity": "各回先着15組",
+        "requires_application": true,
+        "application_start": "2027-01-26",
+        "application_end": "",
+        "application_method": "児童館の受付または電話",
+        "notes": [
+          "予告（2月の行事）",
+          "1部 10:30〜11:00、2部 11:10〜11:40",
+          "講師：法島太郎先生"
+        ]
+      },
+      {
+        "title": "たまごタイム",
+        "subtitle": "ゆうキッズスタート事業",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-15",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "ねんねの赤ちゃん（妊娠中の方とパートナーも）",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "保護者同士の交流やふれあい遊び",
+          "3学期初回は15日（金）"
+        ]
+      },
+      {
+        "title": "ぴよぴよタイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-15",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "ハイハイを始めたら",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "手遊びやふれあい遊び、工作、ママトーク。不定期で足型も",
+          "3学期初回は15日（金）"
+        ]
+      },
+      {
+        "title": "ぴょんぴょんタイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-12",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "よちよち歩きを始めたら",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "体操や体を動かした遊び、季節の工作、絵本の読み聞かせ",
+          "3学期初回は12日（火）"
+        ]
+      },
+      {
+        "title": "のりものタイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-08",
+            "start": "10:00",
+            "end": "12:00"
+          },
+          {
+            "date": "2027-01-16",
+            "start": "11:45",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-23",
+            "start": "11:45",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-30",
+            "start": "11:45",
+            "end": "13:00"
+          }
+        ],
+        "place": "遊戯室",
+        "target": "乳幼児親子",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "コンビカーなどの乗り物で遊べる",
+          "8日（金）は12:00まで"
+        ]
+      },
+      {
+        "title": "プレイランド",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "10:00",
+            "end": "13:00"
+          }
+        ],
+        "place": "遊戯室",
+        "target": "乳幼児親子",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "ボール・トンネル・ジャングルジム・コンビカーなどの遊具で遊べる",
+          "5〜7日（小学校の冬休み）と25日（学校休業日）は小学生が朝から来館するため、終日乳幼児室のみ利用可"
+        ]
+      },
+      {
+        "title": "サンカード利用の日",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-10",
+            "start": "09:00",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-17",
+            "start": "09:00",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-24",
+            "start": "09:00",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-31",
+            "start": "09:00",
+            "end": "17:00"
+          }
+        ],
+        "place": "",
+        "target": "親子・団体（要サンカード）",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "小学生以上も保護者の付き添いが必要",
+          "3日（日）はお休み"
+        ]
+      }
+    ],
+    "closed_days": [
+      {
+        "date": "2027-01-01",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-02",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-03",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-04",
+        "reason": "年始のお休み"
+      },
+      {
+        "date": "2027-01-09",
+        "reason": "館内整理日"
+      },
+      {
+        "date": "2027-01-11",
+        "reason": "成人の日"
+      }
+    ]
+  }
+}

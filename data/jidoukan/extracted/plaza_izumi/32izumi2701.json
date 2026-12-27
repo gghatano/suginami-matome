@@ -1,0 +1,814 @@
+{
+  "pdf_url": "https://www.city.suginami.tokyo.jp/documents/3531/32izumi2701.pdf",
+  "pdf_label": "子ども・子育てプラザ和泉のニュース1月号（PDF：4,755KB）",
+  "sha256": "976c4899ebbf6dc1b8540b1f45259520f5d8795bf74f5828185311ceaf7bdec4",
+  "extracted_at": "2026-12-27T23:23:58+00:00",
+  "method": "claude-scheduled-session",
+  "data": {
+    "year": 2027,
+    "month": 1,
+    "events": [
+      {
+        "title": "ヘアカット講座",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-22",
+            "start": "10:30",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子（保護者のみの参加も可）",
+        "capacity": "15組",
+        "requires_application": true,
+        "application_start": "2027-01-08",
+        "application_end": "",
+        "application_method": "窓口",
+        "notes": [
+          "現役の美容師さんが、おうちでできる子どものヘアカットのコツや、上手なバリカンの使い方を教えてくれる",
+          "講師：長﨑 泰道さん"
+        ]
+      },
+      {
+        "title": "Let's チアダンス！",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-26",
+            "start": "14:30",
+            "end": "15:30"
+          }
+        ],
+        "place": "",
+        "target": "年少・年中・年長児",
+        "capacity": "20名",
+        "requires_application": true,
+        "application_start": "2027-01-06",
+        "application_end": "2027-01-20",
+        "application_method": "窓口または電話",
+        "notes": [
+          "ポンポンを持って音楽に合わせて身体を動かす",
+          "保護者も同伴で参加",
+          "講師：中村 陽子さん",
+          "協力：杉並区スポーツ振興財団"
+        ]
+      },
+      {
+        "title": "離乳食講座",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-15",
+            "start": "10:30",
+            "end": "11:15"
+          }
+        ],
+        "place": "",
+        "target": "離乳食開始前〜完了食ぐらいまでの乳幼児親子",
+        "capacity": "15組",
+        "requires_application": true,
+        "application_start": "2026-12-25",
+        "application_end": "",
+        "application_method": "窓口",
+        "notes": [
+          "離乳食の困りごとを管理栄養士さんに相談できる。離乳食のポイントや時短レシピも",
+          "講師：管理栄養士・フードコーディネーター 植草 真奈美さん"
+        ]
+      },
+      {
+        "title": "プラザ講演会〜助産師さんに聞いてみよう〜だっこのしかたとだっこひもの使い方",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-29",
+            "start": "10:30",
+            "end": "12:00"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子",
+        "capacity": "12組",
+        "requires_application": true,
+        "application_start": "2027-01-15",
+        "application_end": "",
+        "application_method": "窓口",
+        "notes": [
+          "安全で安心なだっこのしかたを助産師さんが教えてくれる。腱鞘炎などのだっこの悩み相談や、今使っているだっこひもの調整も",
+          "講座終了後に個別相談会あり",
+          "持ち物：普段使っているだっこひも",
+          "講師：助産師 内田 綾子さん、助産師 白須 陽子さん"
+        ]
+      },
+      {
+        "title": "おもちゃのひろば",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-17",
+            "start": "14:00",
+            "end": "15:30"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "普段は出ていない特別な木のおもちゃで自由に遊べる",
+          "協力：長谷川 弘子さん"
+        ]
+      },
+      {
+        "title": "クラフトタイム「ペットボトルブレスレット」",
+        "subtitle": "",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-29",
+            "start": "15:30",
+            "end": "16:00"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子・小学生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "ペットボトルに好きな色をぬってオリジナルブレスレットを作る",
+          "作りたい人は時間内に受付へ"
+        ]
+      },
+      {
+        "title": "2027 和泉節分祭",
+        "subtitle": "",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-31",
+            "start": "13:00",
+            "end": "15:00"
+          }
+        ],
+        "place": "杉並和泉学園小アリーナ",
+        "target": "どなたでも",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "地域行事のお知らせ",
+          "受付時間 12:30〜14:00",
+          "豆まき、鉄道模型の運転、ポンプ車との記念撮影、起震車体験（ポンプ車・起震車は雨天中止）",
+          "詳細は館内で配布しているチラシを確認。時間は前後することがある"
+        ]
+      },
+      {
+        "title": "いちごタイム",
+        "subtitle": "年齢別プログラム",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "11:10",
+            "end": "11:40"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "11:10",
+            "end": "11:40"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "11:10",
+            "end": "11:40"
+          }
+        ],
+        "place": "",
+        "target": "0〜7か月の乳幼児親子",
+        "capacity": "当日申込（開始時間までに受付で）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": []
+      },
+      {
+        "title": "みかんタイム",
+        "subtitle": "年齢別プログラム",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-14",
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "10:30",
+            "end": "11:00"
+          }
+        ],
+        "place": "",
+        "target": "8か月〜1歳0か月の乳幼児親子",
+        "capacity": "当日申込（開始時間までに受付で）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": []
+      },
+      {
+        "title": "りんごタイム",
+        "subtitle": "年齢別プログラム",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "10:30",
+            "end": "11:00"
+          }
+        ],
+        "place": "",
+        "target": "1歳1か月〜1歳7か月の乳幼児親子",
+        "capacity": "当日申込（開始時間までに受付で）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": []
+      },
+      {
+        "title": "ぶどうタイム",
+        "subtitle": "年齢別プログラム",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-12",
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "10:30",
+            "end": "11:00"
+          }
+        ],
+        "place": "",
+        "target": "1歳8か月〜3歳の乳幼児親子",
+        "capacity": "当日申込（開始時間までに受付で）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": []
+      },
+      {
+        "title": "おもちゃ病院",
+        "subtitle": "",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-07",
+            "start": "13:00",
+            "end": "15:00"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子・小学生親子",
+        "capacity": "申込不要（1家庭1点まで）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "受付：1/4（月）9:00〜当日14:00、引き取りは当日18:00まで",
+          "必ず保護者の方がお持ちください。精密機器（電子ゲーム、トイカメラなど）は修理不可",
+          "協力：杉並おもちゃドクターズ"
+        ]
+      },
+      {
+        "title": "身長体重測定",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "11:20",
+            "end": "11:50"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "協力：民生児童委員・主任児童委員"
+        ]
+      },
+      {
+        "title": "つーちゃんのわらべうた",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-14",
+            "start": "11:10",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "プレパパ・プレママ、おおよそ0〜1歳親子",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "講師：塚原 道子さん"
+        ]
+      },
+      {
+        "title": "絵本ライブ",
+        "subtitle": "",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-20",
+            "start": "14:45",
+            "end": "15:15"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子・小学生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "「対話式」絵本の読み語りの会",
+          "協力：こどもの成長を護る杉並ネットワーク 代表 井原 太一さん"
+        ]
+      },
+      {
+        "title": "手形・足形タイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-18",
+            "start": "10:30",
+            "end": "11:00"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "汚れても良い服装で。持ち物：ウェットティッシュ"
+        ]
+      },
+      {
+        "title": "いっしょにあそぼ！",
+        "subtitle": "",
+        "audience": "all",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-07",
+            "start": "16:30",
+            "end": "16:45"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "16:30",
+            "end": "16:45"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "16:30",
+            "end": "16:45"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "16:30",
+            "end": "16:45"
+          }
+        ],
+        "place": "",
+        "target": "3歳以上の親子・小学生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "小学生と一緒に身体を動かしたりゲームをしたりする"
+        ]
+      },
+      {
+        "title": "ベビータイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-04",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-05",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-06",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-08",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-10",
+            "start": "14:30",
+            "end": "14:40"
+          },
+          {
+            "date": "2027-01-12",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-24",
+            "start": "14:30",
+            "end": "14:40"
+          },
+          {
+            "date": "2027-01-25",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-31",
+            "start": "14:30",
+            "end": "14:40"
+          }
+        ],
+        "place": "",
+        "target": "0〜1歳児親子",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "絵本やふれあい遊び",
+          "13日・27日は小学生も一緒に参加（ベビータイムプラス！）",
+          "17日（日）はプログラム実施のためお休み"
+        ]
+      },
+      {
+        "title": "ベビータイムプラス！",
+        "subtitle": "",
+        "audience": "all",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "start": "15:30",
+            "end": "15:40"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "15:30",
+            "end": "15:40"
+          }
+        ],
+        "place": "",
+        "target": "小学生・0〜1歳児親子",
+        "capacity": "申込不要（小学生は当日15:15までに受付で申込）",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "毎月第2・第4水曜日。ベビータイム内で小学生が絵本の読み聞かせや手遊びをする",
+          "小学生の参加がない場合は通常のベビータイム"
+        ]
+      },
+      {
+        "title": "小学生タイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-06",
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "date": "2027-01-07",
+            "start": "16:45",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "16:45",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "16:45",
+            "end": "17:45"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "16:45",
+            "end": "17:45"
+          }
+        ],
+        "place": "",
+        "target": "小学生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "小学生がホールを占有して遊べる"
+        ]
+      },
+      {
+        "title": "プチ小学生タイム",
+        "subtitle": "",
+        "audience": "kids",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-04",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-05",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-08",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-12",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-25",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "16:30",
+            "end": "17:00"
+          }
+        ],
+        "place": "",
+        "target": "小学生",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "小学生が優先的にホールの半面（ボール遊びエリア）を使える",
+          "小学生の利用がない場合は乳幼児親子のスペース"
+        ]
+      },
+      {
+        "title": "でんしゃランド",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-09",
+            "start": "10:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-16",
+            "start": "10:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-23",
+            "start": "10:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-30",
+            "start": "10:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "乳幼児親子",
+        "capacity": "申込不要",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "この時間だけの特別な電車で遊ぶ"
+        ]
+      }
+    ],
+    "closed_days": [
+      {
+        "date": "2027-01-01",
+        "reason": "年末年始"
+      },
+      {
+        "date": "2027-01-02",
+        "reason": "年末年始"
+      },
+      {
+        "date": "2027-01-03",
+        "reason": "年末年始・休業日（第1日曜）"
+      },
+      {
+        "date": "2027-01-11",
+        "reason": "成人の日"
+      }
+    ]
+  }
+}

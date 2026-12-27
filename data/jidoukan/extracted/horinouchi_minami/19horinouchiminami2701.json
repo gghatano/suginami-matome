@@ -1,0 +1,219 @@
+{
+  "pdf_url": "https://www.city.suginami.tokyo.jp/documents/3539/19horinouchiminami2701.pdf",
+  "pdf_label": "ゆうキッズのおたより（ゆうキッズほりみなみ１月号）（PDF：467KB）",
+  "sha256": "c228f51a20fbc4ef92d39f00685d5d063adc51ab4e4e70d62cb3d5604ccf6393",
+  "extracted_at": "2026-12-27T23:23:58+00:00",
+  "method": "claude-scheduled-session",
+  "data": {
+    "year": 2027,
+    "month": 1,
+    "events": [
+      {
+        "title": "ねんねタイム",
+        "subtitle": "ゆうキッズスタート事業",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-19",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "おおむね6か月までのねんねの赤ちゃん",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "ふれあい遊びやおしゃべり"
+        ]
+      },
+      {
+        "title": "すくすくタイム",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-21",
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "11:00",
+            "end": "11:30"
+          }
+        ],
+        "place": "",
+        "target": "おおむね6か月以上の子",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "ふれあい遊び、絵本の読み聞かせ、工作"
+        ]
+      },
+      {
+        "title": "ゆうキッズ（遊戯室の利用）",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": true,
+        "sessions": [
+          {
+            "date": "2027-01-12",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-13",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-14",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-15",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-18",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-19",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-20",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-21",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-22",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-25",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-26",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-27",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-28",
+            "start": "10:00",
+            "end": "13:00"
+          },
+          {
+            "date": "2027-01-29",
+            "start": "10:00",
+            "end": "13:00"
+          }
+        ],
+        "place": "堀ノ内南学童クラブ内 遊戯室",
+        "target": "0歳からの未就学児と保護者",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "月〜金 10:00〜小学生の下校時刻まで（1月は13:00まで）",
+          "土日祝と小学校が休みの日は利用不可",
+          "昼食は12:00〜13:00に遊戯室で可"
+        ]
+      },
+      {
+        "title": "子どもセンター子育て出張相談",
+        "subtitle": "",
+        "audience": "baby",
+        "regular": false,
+        "sessions": [
+          {
+            "date": "2027-02-16",
+            "start": "",
+            "end": ""
+          },
+          {
+            "date": "2027-02-18",
+            "start": "",
+            "end": ""
+          }
+        ],
+        "place": "",
+        "target": "",
+        "capacity": "",
+        "requires_application": false,
+        "application_start": "",
+        "application_end": "",
+        "application_method": "",
+        "notes": [
+          "予告（2月の行事）",
+          "16日（火）はねんねタイム、18日（木）はすくすくタイムに来る。時刻の記載はなし",
+          "和泉子どもセンターの職員が出張型利用者支援事業として来る。保育所のこと、子育て応援券の使い方などを相談できる"
+        ]
+      }
+    ],
+    "closed_days": [
+      {
+        "date": "2027-01-01",
+        "reason": "年末年始休業"
+      },
+      {
+        "date": "2027-01-04",
+        "reason": "小学校冬休み"
+      },
+      {
+        "date": "2027-01-05",
+        "reason": "小学校冬休み"
+      },
+      {
+        "date": "2027-01-06",
+        "reason": "小学校冬休み"
+      },
+      {
+        "date": "2027-01-07",
+        "reason": "小学校始業式"
+      },
+      {
+        "date": "2027-01-08",
+        "reason": "小学校の下校が早いため"
+      },
+      {
+        "date": "2027-01-11",
+        "reason": "成人の日"
+      }
+    ]
+  }
+}
