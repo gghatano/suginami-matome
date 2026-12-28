@@ -1,5 +1,35 @@
 [
   {
+    "id": "goguynet_2eb32126",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】大晦日は除夜の鐘をついて新年を迎えよう♪杉並区で一般参加できるお寺6か所をご紹介します！",
+    "url": "https://suginami.goguynet.jp/2026/12/29/zyoyanokane2026/",
+    "summary": "2026年も残すところあとわずかとなりました。皆さんは大晦日の予定はお決まりでしょうか？ 一年の締めくくりとなる大晦日。年越しそばを食べたり、初詣に出かけたりと、さまざまな過ごし方がありますが、今年は除夜の鐘をついて新年 [&#8230;]",
+    "published_at": "2026-12-28",
+    "fetched_at": "2026-12-28",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_0916-1024x767.jpeg",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_a05d25ff",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】年末年始のごみ収集はいつまで？大掃除の前にスケジュールをチェック！",
+    "url": "https://suginami.goguynet.jp/2026/12/28/gomi2026-2027/",
+    "summary": "今年も残すところあとわずか。年末の大掃除に向けて、お家の片付けを始めている方もいらっしゃるかもしれませんね。 年末年始は、ごみ・資源の収集日や粗大ごみの受付日が通常と異なります。 杉並区では、2026年12月31日(木) [&#8230;]",
+    "published_at": "2026-12-27",
+    "fetched_at": "2026-12-28",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_1765.jpeg",
+    "event_dates": [
+      "2026-12-31"
+    ]
+  },
+  {
     "id": "suginami_city_d7e848c9",
     "source": "杉並区公式",
     "source_key": "suginami_city",
@@ -7082,34 +7112,6 @@
     "fetched_at": "2026-11-01",
     "category": "イベント",
     "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "sesion_e7fa4967",
-    "source": "セシオン杉並",
-    "source_key": "sesion",
-    "source_url": "https://www.sesion-suginami.jp/",
-    "title": "すぎなみデジタルライフアップセミナー",
-    "url": "https://www.sesion-suginami.jp/event/meeting/8075",
-    "summary": "",
-    "published_at": "2026-11-01",
-    "fetched_at": "2026-11-01",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "sesion_56b93edd",
-    "source": "セシオン杉並",
-    "source_key": "sesion",
-    "source_url": "https://www.sesion-suginami.jp/",
-    "title": "ホール自由見学DAY Vol.2 プロジェクター＆大スクリーンの日 ～ 巨大スクリーンに自分が映る！？ ～",
-    "url": "https://www.sesion-suginami.jp/event/hall/8029",
-    "summary": "",
-    "published_at": "2026-11-01",
-    "fetched_at": "2026-11-01",
-    "category": "イベント",
-    "image": "https://www.sesion-suginami.jp/cms/wp-content/uploads/2026/10/20260925_122126-300x225.jpg",
     "event_dates": []
   }
 ]
