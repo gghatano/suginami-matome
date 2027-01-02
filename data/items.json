@@ -1,5 +1,36 @@
 [
   {
+    "id": "sesion_1656de3b",
+    "source": "セシオン杉並",
+    "source_key": "sesion",
+    "source_url": "https://www.sesion-suginami.jp/",
+    "title": "すぎなみ大人塾総合コースラーニングデザイン・ラボ",
+    "url": "https://www.sesion-suginami.jp/event/meeting/7474",
+    "summary": "",
+    "published_at": "2027-01-02",
+    "fetched_at": "2027-01-02",
+    "category": "イベント",
+    "image": "https://www.sesion-suginami.jp/cms/wp-content/uploads/2026/07/jibunrabo2026_ページ_1.jpg",
+    "event_dates": []
+  },
+  {
+    "id": "goguynet_191c13fa",
+    "source": "号外NET杉並区",
+    "source_key": "goguynet",
+    "source_url": "https://suginami.goguynet.jp/",
+    "title": "【杉並区】参加チーム大募集♪「第25回すぎなみ名物ファミリー駅伝」が2027年2月21日（日）に東高円寺で開催！参加締切は1月7日までですよ。",
+    "url": "https://suginami.goguynet.jp/2027/01/02/family-ekiden2027/",
+    "summary": "杉並区の冬の恒例イベント「第25回 すぎなみ名物ファミリー駅伝」が、2027年2月21日（日）に開催されます！ ■開催日：2027年2月21日（日） ■時間：午前11時30分～午後3時30分（予定） ■会場：蚕糸の森公園 [&#8230;]",
+    "published_at": "2027-01-01",
+    "fetched_at": "2027-01-02",
+    "category": "イベント",
+    "image": "https://suginami.goguynet.jp/wp-content/uploads/sites/69/2026/12/IMG_2089-1024x767.jpeg",
+    "event_dates": [
+      "2027-01-07",
+      "2027-02-21"
+    ]
+  },
+  {
     "id": "sesion_2f43e90e",
     "source": "セシオン杉並",
     "source_key": "sesion",
@@ -7055,34 +7086,6 @@
     "source_url": "https://www.city.suginami.tokyo.jp/",
     "title": "家族介護教室　フレイルってなに　自分らしく生活するために（浜田山会館）",
     "url": "https://www.city.suginami.tokyo.jp/s039/event/29325.html",
-    "summary": "",
-    "published_at": "2026-11-14",
-    "fetched_at": "2026-11-14",
-    "category": "イベント",
-    "image": "",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_d4883353",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "地域福祉講演会とミニコンサート「がんが教えてくれたこと」自分に向き合って見つけた夢（西荻地域区民センター・勤労福祉会館）",
-    "url": "https://www.city.suginami.tokyo.jp/s042/event/29072.html",
-    "summary": "",
-    "published_at": "2026-11-14",
-    "fetched_at": "2026-11-14",
-    "category": "イベント",
-    "image": "https://www.city.suginami.tokyo.jp/images/29072/kiyamashi2.jpg",
-    "event_dates": []
-  },
-  {
-    "id": "suginami_city_12dac8e1",
-    "source": "杉並区公式",
-    "source_key": "suginami_city",
-    "source_url": "https://www.city.suginami.tokyo.jp/",
-    "title": "杉並区医師会 区民向け講演会 「骨粗しょう症」（杉並区医師会館）",
-    "url": "https://www.city.suginami.tokyo.jp/s045/event/29244.html",
     "summary": "",
     "published_at": "2026-11-14",
     "fetched_at": "2026-11-14",
